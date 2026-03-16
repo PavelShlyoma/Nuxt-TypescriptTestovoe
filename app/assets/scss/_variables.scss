@@ -1,0 +1,35 @@
+$colors: (
+        'black': #100300,
+        'white': #ffffff,
+        'dark': #6F6F6F,
+        'red': #FF0000,
+        'gray': #F5F5F5,
+);
+
+@function color($key) {
+  @return map-get($colors, $key);
+}
+
+$size: (
+        'fs-xs': 12px,
+        'fs-sm': 14px,
+        'fs-md': 16px,
+        'fs-base': 24px,
+        'fs-lg': 26px,
+        'fs-xl': 42px,
+        'fs-2xl': 64px,
+);
+
+@function size($key) {
+  @return map-get($size, $key);
+}
+
+$weight: (
+        'regular': 400,
+        'medium': 500,
+        'semibold': 600,
+);
+
+@function weight($key) {
+  @return map-get($weight, $key);
+}

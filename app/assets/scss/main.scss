@@ -1,0 +1,45 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+@import "fonts";
+
+body {
+  @include indents;
+  font-family: 'Golos Text', sans-serif;
+}
+
+button {
+  cursor: pointer;
+}
+
+ul {
+  @include indents;
+}
+
+li {
+  list-style: none;
+}
+
+;
+
+a {
+  text-decoration: none;
+  display: block;
+}
+
+h1 {
+  @include indents;
+}
+
+h2 {
+  @include indents;
+}
+
+;
+
+.container {
+  max-width: 1320px;
+  margin: 0 auto;
+  @include mobile {
+    max-width: 320px;
+  }
+}
